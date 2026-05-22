@@ -19,7 +19,7 @@
 </p>
 <img src="https://img.shields.io/badge/DISCORD-FREZZ-5865F2?style=for-the-badge&logo=discord&logoColor=white" /> <img src="https://img.shields.io/badge/PROFILE_VIEWS-1,901-404040?style=for-the-badge" />
 <br /><br />
-<a href="https://github.com/Frezzws?tab=repositories">
+<a href="https://github.com/frxzzs?tab=repositories">
   <img src="https://img.shields.io/badge/CHECK_OUT_MY_REPOS-→-38bdf8?style=for-the-badge" />
 </a>
 </div>
